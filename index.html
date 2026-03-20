@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gushwork Assignment - Responsive Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="sticky-header" class="header-hidden">
+        <div class="container">
+            <div class="logo">GUSHWORK</div>
+            <nav class="sticky-nav">
+                <ul>
+                    <li><a href="#solutions">Solutions</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </nav>
+            <button class="cta-btn">Get Started</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <nav class="main-nav container">
+                <div class="logo">GUSHWORK</div>
+                <ul class="nav-links">
+                    <li><a href="#">Solutions</a></li>
+                    <li><a href="#">Company</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+                <button class="hero-cta">Contact Us</button>
+            </nav>
+            <div class="hero-content">
+                <h1>Scale Your Operations <br><span>With Precision</span></h1>
+                <p>Scroll down to see the sticky header and interactive zoom carousel.</p>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <div class="container">
+                <h2>Our Portfolio</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="img-wrapper">
+                            <img src="https://picsum.photos/id/1/1200/800" alt="Slide 1" class="zoom-img">
+                        </div>
+                        <div class="img-wrapper">
+                            <img src="https://picsum.photos/id/2/1200/800" alt="Slide 2" class="zoom-img">
+                        </div>
+                        <div class="img-wrapper">
+                            <img src="https://picsum.photos/id/3/1200/800" alt="Slide 3" class="zoom-img">
+                        </div>
+                    </div>
+                    
+                    <button class="ctrl-btn prev" aria-label="Previous">❮</button>
+                    <button class="ctrl-btn next" aria-label="Next">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="spacer"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
